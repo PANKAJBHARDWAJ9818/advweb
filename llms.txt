@@ -1,0 +1,17 @@
+# Chambers of Advocate Hamendra Singh
+
+> Informational legal portal for the Chambers of Advocate Hamendra Singh, High Court and Sessions Trial Counsel in New Delhi, India, practicing criminal defense litigation under BNSS, BNS, NDPS Act, PMLA, and Constitutional writ jurisdiction.
+
+## Core Pages & Anchors
+- [Main Portal](https://advweb.edgeone.dev/): Overview of criminal defense practice areas, courtroom execution protocol, and confidential case intake.
+- [The Chambers & Doctrine](https://advweb.edgeone.dev/#chambers): Practice philosophy on presumption of innocence and 24/7 emergency custody desk.
+- [Practice Areas & Statutory Dossiers](https://advweb.edgeone.dev/#practice): Five core criminal defense practice areas and applicable Indian statutes.
+- [Defense Protocol](https://advweb.edgeone.dev/#protocol): Four-step courtroom execution workflow from FIR audit to trial cross-examination.
+- [Confidential Case Consultation](https://advweb.edgeone.dev/#consultation): Privileged case intake form and New Delhi chamber contact details.
+
+## Criminal Defense Practice Areas
+- **Bail & Anticipatory Bail** (`#dossier-bail`): Pre-arrest protection, regular bail, Section 35 BNSS arrest safeguards, and default bail under Section 187(3) BNSS (Sections 482 & 483 BNSS / Sections 438 & 439 CrPC).
+- **Serious Criminal Trials** (`#dossier-sessions`): Sessions Court defense in homicide, attempt to murder, and Arms Act prosecutions under Sections 101, 103, and 109 BNS.
+- **White-Collar & Economic Offenses** (`#dossier-whitecollar`): Defense in ED (PMLA Sections 3, 4, 19, 45), EOW, SFIO, and CBI investigations, plus bank account defreezing.
+- **NDPS & Special Statutes** (`#dossier-ndps`): Commercial-quantity bail and procedural audits under Sections 37, 42, 50, and 52A of the NDPS Act.
+- **Quashing & Appellate Litigation** (`#dossier-quashing`): High Court writ and inherent jurisdiction petitions under Article 226 and Section 528 BNSS (Section 482 CrPC).
